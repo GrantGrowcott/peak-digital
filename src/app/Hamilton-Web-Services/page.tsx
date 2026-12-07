@@ -1,6 +1,8 @@
 import GetStarted from "../components/GetStarted";
 import Image from "next/image";
 
+
+
 const HamiltonWebDesign = () => {
   return (
     <div className="w-[90%] mx-auto pt-[100px]">

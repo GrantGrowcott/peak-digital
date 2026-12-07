@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 
+
+
 export const metadata = {
   title: "Peak Digital | Customer Acquisition & Local SEO Hamilton",
   description:
@@ -185,6 +187,7 @@ export default function Home() {
                   alt="Bright, modern business workspace"
                   width={1400}
                   height={1000}
+                  loading="eager"
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="h-[430px] w-full rounded-[1.5rem] object-cover sm:h-[500px]"
                 />
