@@ -1,71 +1,70 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { iconSizes } from "../../../constants";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
 
   const pages = [
     { label: "Home", href: "/" },
-    { label: "About", href: "/About" },
-    { label: "Services", href: "/Services" },
-    { label: "Contact", href: "/Contact" },
-    { label: "Hamilton Web", href: "/Hamilton-Web" },
+    { label: "Our Approach", href: "/#approach" },
+    { label: "Services", href: "/#services" },
+    { label: "About Us", href: "/#about" },
+    { label: "FAQs", href: "/#faq" },
   ];
 
   const services = [
+    "Local SEO & Visibility",
     "Website Design",
-    "Search Engine Optimization",
-    "Web Applications",
-    "Graphic Design",
-    "Paid Advertising",
+    "Landing Page Optimization",
+    "Enquiry & Booking Optimization",
+    "Performance Tracking",
   ];
 
   return (
-    <footer className="bg-slate-950 text-white">
-      <div className="max-w-7xl mx-auto px-6 sm:px-8 pt-16 pb-12">
+    <footer className="bg-[#24162f] text-white">
+      <div className="mx-auto max-w-7xl px-6 pb-10 pt-16 lg:px-10">
 
-        {/* Main Footer */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-12 lg:gap-10">
+        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-12 lg:gap-10">
 
           {/* Brand and Contact */}
-          <div className="lg:col-span-5 flex flex-col items-start gap-6">
+          <div className="flex flex-col items-start gap-6 lg:col-span-5">
             <Link href="/" className="inline-flex">
               <Image
                 src="/logo.svg"
-                width={iconSizes.logoWidth}
-                height={iconSizes.logoHeight}
-                alt="Peak Digital Logo"
-                className="w-[155px] h-auto object-contain"
+                width={220}
+                height={65}
+                alt="Peak Digital"
+                className="h-12 w-auto object-contain"
               />
             </Link>
 
-            <p className="text-slate-400 text-sm leading-7 max-w-sm">
-              Helping businesses grow through thoughtful digital experiences,
-              professional websites, and innovative technology.
+            <p className="max-w-sm text-sm leading-7 text-purple-200/70">
+              Helping Hamilton businesses attract the right customers,
+              build trust online and turn more website visitors into
+              enquiries and bookings.
             </p>
 
-            <div className="flex flex-col gap-3 mt-1">
+            <div className="mt-1 flex flex-col gap-3">
               <a
                 href="mailto:hello@peakdigital.ca"
-                className="text-sm text-slate-300 hover:text-white transition-colors"
+                className="text-sm text-purple-200/80 transition hover:text-white"
               >
                 hello@peakdigital.ca
               </a>
 
               <a
                 href="tel:+19055170696"
-                className="text-sm text-slate-300 hover:text-white transition-colors"
+                className="text-sm text-purple-200/80 transition hover:text-white"
               >
                 (905) 517-0696
               </a>
             </div>
           </div>
 
-          {/* Pages */}
+          {/* Navigation */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold tracking-wider uppercase text-white mb-6">
+            <h3 className="mb-6 text-sm font-bold uppercase tracking-wider text-white">
               Explore
             </h3>
 
@@ -74,7 +73,7 @@ const Footer = () => {
                 <li key={page.label}>
                   <Link
                     href={page.href}
-                    className="text-sm text-slate-400 hover:text-white transition-colors duration-200"
+                    className="text-sm text-purple-200/70 transition duration-200 hover:text-white"
                   >
                     {page.label}
                   </Link>
@@ -85,15 +84,15 @@ const Footer = () => {
 
           {/* Services */}
           <div className="lg:col-span-4">
-            <h3 className="text-sm font-semibold tracking-wider uppercase text-white mb-6">
-              Our Services
+            <h3 className="mb-6 text-sm font-bold uppercase tracking-wider text-white">
+              What We Do
             </h3>
 
             <ul className="flex flex-col gap-4">
               {services.map((service) => (
                 <li
                   key={service}
-                  className="text-sm text-slate-400"
+                  className="text-sm text-purple-200/70"
                 >
                   {service}
                 </li>
@@ -104,14 +103,16 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="mt-16 pt-7 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-slate-500 text-center sm:text-left">
+        <div className="mt-16 flex flex-col items-center justify-between gap-4 border-t border-purple-200/15 pt-7 sm:flex-row">
+
+          <p className="text-center text-xs text-purple-200/50 sm:text-left">
             © {currentYear} Peak Digital. All rights reserved.
           </p>
 
-          <p className="text-xs text-slate-500">
-            Designed to help your business grow.
+          <p className="text-xs text-purple-200/50">
+            Helping Hamilton businesses grow online.
           </p>
+
         </div>
 
       </div>

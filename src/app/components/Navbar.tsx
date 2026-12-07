@@ -1,110 +1,96 @@
-"use client";
 
-import React, { useState } from "react";
-import Link from "next/link";
 import Image from "next/image";
-import { AiOutlineMenu, AiOutlineClose } from "react-icons/ai";
+import Link from "next/link";
 
-const NavBar = () => {
-  const [click, setClick] = useState(false);
-
-  const closeMenu = () => setClick(false);
-
-  const navLinks = [
-    { label: "Home", href: "/" },
-    { label: "About", href: "/About" },
-    { label: "Services", href: "/Services" },
-    { label: "Contact", href: "/Contact" },
-  ];
-
+export default function NavBar() {
   return (
-    <header className="relative z-50 w-full bg-white border-b border-slate-100">
-      <nav className="max-w-7xl mx-auto px-5 sm:px-8">
-        <div className="flex items-center justify-between h-[76px]">
-          {/* Logo */}
-          <Link href="/" onClick={closeMenu} className="flex items-center shrink-0 min-w-0">
-            <Image
-              src="/logo.svg"
-              width={145}
-              height={50}
-              alt="Peak Digital Logo"
-              priority
-              className="block w-[125px] sm:w-[145px] h-auto max-h-[52px] object-contain object-left"
-            />
+    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white shadow-sm">
+      <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
+
+        {/* Full logo */}
+        <Link href="/" className="flex shrink-0 items-center">
+          <Image
+            src="/logo.svg"
+            alt="Peak Digital"
+            width={220}
+            height={65}
+            priority
+            className="h-12 w-auto object-contain"
+          />
+        </Link>
+
+        {/* Desktop navigation */}
+        <div className="hidden items-center gap-8 md:flex">
+          <Link
+            href="/#approach"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
+            How It Works
           </Link>
 
-          {/* Desktop Navigation */}
-          <div className="hidden lg:flex items-center gap-9">
-            {navLinks.map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                className="text-[14px] font-medium text-slate-600 hover:text-slate-950 transition-colors duration-200"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-
-          {/* Desktop CTA */}
-          <div className="hidden lg:flex items-center">
-            <Link
-              href="https://calendly.com/peakdigital-business/30min"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center justify-center bg-[var(--darkPurple)] text-white text-sm font-semibold px-6 py-3 rounded-xl hover:opacity-90 transition-all duration-200 shadow-sm"
-            >
-              Start a Project
-              <span className="ml-2 text-lg">→</span>
-            </Link>
-          </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            type="button"
-            onClick={() => setClick(!click)}
-            className="lg:hidden flex items-center justify-center w-10 h-10 rounded-lg text-slate-800 hover:bg-slate-100 transition-colors"
-            aria-label={click ? "Close navigation menu" : "Open navigation menu"}
-            aria-expanded={click}
-            aria-controls="mobile-navigation"
+          <Link
+            href="/#services"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
           >
-            {click ? <AiOutlineClose size={25} /> : <AiOutlineMenu size={25} />}
-          </button>
+            Services
+          </Link>
+
+          <Link
+            href="/#about"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
+            About
+          </Link>
+
+          <Link
+            href="/#faq"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
+            FAQ
+          </Link>
+
+          <Link
+            href="/apply"
+            className="rounded-full bg-purple-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-purple-700 hover:shadow-lg"
+          >
+            Apply for Free Trial
+          </Link>
         </div>
 
-        {/* Mobile Navigation */}
-        {click && (
-          <div
-            id="mobile-navigation"
-            className="lg:hidden absolute top-full left-0 w-full bg-white border-t border-slate-100 shadow-xl"
-          >
-            <div className="max-w-7xl mx-auto px-6 py-5 flex flex-col gap-1">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  onClick={closeMenu}
-                  className="px-4 py-3 rounded-lg text-[15px] font-medium text-slate-700 hover:bg-slate-50 hover:text-slate-950 transition-colors"
-                >
-                  {link.label}
-                </Link>
-              ))}
+        {/* Mobile navigation */}
+        <div className="md:hidden">
+          <details className="relative">
+            <summary className="cursor-pointer list-none rounded-lg border border-purple-200 px-4 py-2 text-sm font-semibold text-[#21152f] transition hover:bg-purple-50">
+              Menu
+            </summary>
+
+            <div className="absolute right-0 top-12 z-50 flex w-60 flex-col gap-5 rounded-xl border border-slate-200 bg-white p-5 shadow-xl">
+              <Link href="/#approach" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
+                How It Works
+              </Link>
+
+              <Link href="/#services" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
+                Services
+              </Link>
+
+              <Link href="/#about" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
+                About
+              </Link>
+
+              <Link href="/#faq" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
+                FAQ
+              </Link>
 
               <Link
-                href="https://calendly.com/peakdigital-business/30min"
-                target="_blank"
-                rel="noopener noreferrer"
-                onClick={closeMenu}
-                className="mt-3 flex items-center justify-center bg-[var(--darkPurple)] text-white font-semibold text-sm px-5 py-3.5 rounded-xl"
+                href="/apply"
+                className="rounded-full bg-purple-600 px-5 py-3 text-center text-sm font-semibold text-white hover:bg-purple-700"
               >
-                Start a Project →
+                Apply for Free Trial
               </Link>
             </div>
-          </div>
-        )}
+          </details>
+        </div>
       </nav>
     </header>
   );
-};
-
-export default NavBar;
+}

@@ -1,9 +1,10 @@
+
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import "./globals.css";
 import NavBar from "./components/Navbar";
 import Footer from "./components/Footer";
-import Script from "next/script"; 
+import Script from "next/script";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -12,9 +13,9 @@ const montserrat = Montserrat({
 });
 
 export const metadata: Metadata = {
-  title: "Peak Digital | Hamilton Web Design & SEO",
+  title: "Peak Digital | Local SEO & Customer Acquisition Hamilton",
   description:
-    "Peak Digital builds high-converting websites for businesses in Hamilton. Web design, SEO, branding, and app development — all in one place.",
+    "Peak Digital helps Hamilton businesses attract more customers through local SEO, website optimization, and better enquiry and booking experiences.",
 };
 
 export default function RootLayout({
@@ -23,9 +24,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${montserrat.variable}`}>
-      <head>
-        {/* ✅ Google Analytics */}
+    <html lang="en" className={montserrat.variable}>
+      <body className="antialiased">
+        <NavBar />
+        {children}
+        <Footer />
+        
+        {/* Google Analytics */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-HVBMNXYXJZ"
           strategy="afterInteractive"
@@ -35,16 +40,9 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-HVBMNXYXJZ', {
-              page_path: window.location.pathname,
-            });
+            gtag('config', 'G-HVBMNXYXJZ');
           `}
         </Script>
-      </head>
-      <body className="antialiased">
-        <NavBar />
-        {children}
-        <Footer />
       </body>
     </html>
   );
