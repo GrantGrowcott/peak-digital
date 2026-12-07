@@ -1,8 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
 
-
-
 export const metadata = {
   title: "Peak Digital | Customer Acquisition & Local SEO Hamilton",
   description:
@@ -191,11 +189,11 @@ export default function Home() {
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="h-[430px] w-full rounded-[1.5rem] object-cover sm:h-[500px]"
                 />
-                <div className="absolute inset-x-2 bottom-2 rounded-b-[1.5rem] bg-gradient-to-t from-[#21152f]/95 via-[#21152f]/70 to-transparent p-7 pt-24">
+
+                <div className="absolute inset-x-2 bottom-2 rounded-b-[1.5rem] bg-gradient-to-t from-[#21152f] via-[#21152f]/90 to-transparent px-7 pb-8 pt-32">
                   <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-300">
                     Better online experiences
                   </p>
-                  <p className="mt-2 text-2xl font-bold text-white">From discovery to enquiry.</p>
                 </div>
               </div>
 
@@ -564,76 +562,76 @@ export default function Home() {
 
       {/* ABOUT / VALUES */}
       <section id="about" className="scroll-mt-24 bg-[#faf8fc] px-6 py-20 lg:px-10 lg:py-28">
-  <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
-    <div className="relative">
-      <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-purple-300/40 to-fuchsia-300/30 blur-xl" />
+        <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
+          <div className="relative">
+            <div className="absolute -inset-4 rounded-[2rem] bg-gradient-to-br from-purple-300/40 to-fuchsia-300/30 blur-xl" />
 
-      <div className="relative h-[420px] w-full overflow-hidden rounded-[2rem] shadow-xl">
-        <Image
-          src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=90"
-          alt="Team collaborating around a table"
-          fill
-          sizes="(max-width: 1024px) 100vw, 50vw"
-          className="object-cover"
-        />
-      </div>
+            <div className="relative h-[420px] w-full overflow-hidden rounded-[2rem] shadow-xl">
+              <Image
+                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1400&q=90"
+                alt="Team collaborating around a table"
+                fill
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                className="object-cover"
+              />
+            </div>
 
-      <div className="absolute -bottom-5 -right-3 rounded-2xl bg-[#24162f] px-6 py-5 text-white shadow-xl sm:-right-5">
-        <p className="text-xs font-semibold uppercase tracking-widest text-purple-300">Based in</p>
-        <p className="mt-1 text-xl font-bold">Hamilton, Ontario</p>
-      </div>
-    </div>
-
-    <div>
-      <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-600">Why Peak Digital</p>
-      <h2 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
-        Practical improvements. Honest communication.
-      </h2>
-      <p className="mt-6 leading-8 text-gray-600">
-        We believe good marketing starts with understanding the business, its customers and the problems standing
-        between interest and a confirmed customer.
-      </p>
-
-      <div className="mt-8 space-y-6">
-        <div className="flex gap-4">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
-            <CheckIcon />
+            <div className="absolute -bottom-5 -right-3 rounded-2xl bg-[#24162f] px-6 py-5 text-white shadow-xl sm:-right-5">
+              <p className="text-xs font-semibold uppercase tracking-widest text-purple-300">Based in</p>
+              <p className="mt-1 text-xl font-bold">Hamilton, Ontario</p>
+            </div>
           </div>
+
           <div>
-            <h3 className="font-bold">Performance before appearance</h3>
-            <p className="mt-1 leading-6 text-gray-500">
-              A good-looking website matters, but it should also serve a clear business purpose.
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-600">Why Peak Digital</p>
+            <h2 className="mt-4 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
+              Practical improvements. Honest communication.
+            </h2>
+            <p className="mt-6 leading-8 text-gray-600">
+              We believe good marketing starts with understanding the business, its customers and the problems standing
+              between interest and a confirmed customer.
             </p>
+
+            <div className="mt-8 space-y-6">
+              <div className="flex gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
+                  <CheckIcon />
+                </div>
+                <div>
+                  <h3 className="font-bold">Performance before appearance</h3>
+                  <p className="mt-1 leading-6 text-gray-500">
+                    A good-looking website matters, but it should also serve a clear business purpose.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
+                  <CheckIcon />
+                </div>
+                <div>
+                  <h3 className="font-bold">Evidence over promises</h3>
+                  <p className="mt-1 leading-6 text-gray-500">
+                    We explain what we can measure, what we cannot guarantee, and where the opportunities are.
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex gap-4">
+                <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
+                  <CheckIcon />
+                </div>
+                <div>
+                  <h3 className="font-bold">Continuous improvement</h3>
+                  <p className="mt-1 leading-6 text-gray-500">
+                    We focus on learning what works and improving the customer journey over time.
+                  </p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
-
-        <div className="flex gap-4">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
-            <CheckIcon />
-          </div>
-          <div>
-            <h3 className="font-bold">Evidence over promises</h3>
-            <p className="mt-1 leading-6 text-gray-500">
-              We explain what we can measure, what we cannot guarantee, and where the opportunities are.
-            </p>
-          </div>
-        </div>
-
-        <div className="flex gap-4">
-          <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-purple-100 text-purple-700">
-            <CheckIcon />
-          </div>
-          <div>
-            <h3 className="font-bold">Continuous improvement</h3>
-            <p className="mt-1 leading-6 text-gray-500">
-              We focus on learning what works and improving the customer journey over time.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+      </section>
 
       {/* FAQ */}
       <section id="faq" className="scroll-mt-24 bg-white px-6 py-20 lg:px-10 lg:py-28">
