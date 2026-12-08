@@ -59,34 +59,51 @@ export default function NavBar() {
 
         {/* Mobile navigation */}
         <div className="md:hidden">
-          <details className="relative">
-            <summary className="cursor-pointer list-none rounded-lg border border-purple-200 px-4 py-2 text-sm font-semibold text-[#21152f] transition hover:bg-purple-50">
+          <details className="group">
+            <summary className="flex cursor-pointer list-none items-center gap-2 rounded-lg border border-purple-200 px-4 py-2 text-sm font-semibold text-[#21152f] transition hover:bg-purple-50">
               Menu
+              <span className="transition-transform duration-200 group-open:rotate-180">
+                ▼
+              </span>
             </summary>
 
-            <div className="absolute right-0 top-12 z-50 flex w-60 flex-col gap-5 rounded-xl border border-slate-200 bg-white p-5 shadow-xl">
-              <Link href="/#approach" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
-                How It Works
-              </Link>
+            <div className="absolute inset-x-0 top-full z-50 border-t border-slate-200 bg-white px-6 py-6 shadow-xl">
+              <div className="mx-auto flex max-w-7xl flex-col gap-2">
+                <Link
+                  href="/#approach"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  How It Works
+                </Link>
 
-              <Link href="/#services" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
-                Services
-              </Link>
+                <Link
+                  href="/#services"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  Services
+                </Link>
 
-              <Link href="/#about" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
-                About
-              </Link>
+                <Link
+                  href="/#about"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  About
+                </Link>
 
-              <Link href="/#faq" className="text-sm font-semibold text-[#21152f] hover:text-purple-600">
-                FAQ
-              </Link>
+                <Link
+                  href="/#faq"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  FAQ
+                </Link>
 
-              <Link
-                href="/apply"
-                className="rounded-full bg-purple-600 px-5 py-3 text-center text-sm font-semibold text-white hover:bg-purple-700"
-              >
-                Apply for Free Trial
-              </Link>
+                <Link
+                  href="/apply"
+                  className="mt-3 rounded-full bg-purple-600 px-5 py-4 text-center text-base font-semibold text-white shadow-md transition hover:bg-purple-700"
+                >
+                  Apply for Free Trial
+                </Link>
+              </div>
             </div>
           </details>
         </div>

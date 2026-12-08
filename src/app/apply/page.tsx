@@ -24,11 +24,11 @@ export default function ApplyPage() {
           </span>
 
           <h1 className="mt-8 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-            Let's find opportunities to grow your business.
+            Let&apos;s find opportunities to grow your business.
           </h1>
 
           <p className="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-purple-100/80 sm:text-xl">
-            Start with a free 7-day trial. We'll identify one meaningful
+            Start with a free 7-day trial. We&apos;ll identify one meaningful
             improvement to help your business attract, convert, or retain more
             potential customers.
           </p>
@@ -62,7 +62,7 @@ export default function ApplyPage() {
               One focused improvement. Seven days to put it into action.
             </h2>
             <p className="mt-5 text-lg leading-relaxed text-slate-600">
-              Rather than overwhelming you with a long list of services, we'll
+              Rather than overwhelming you with a long list of services, we&apos;ll
               look for one practical opportunity that makes sense for your
               business.
             </p>
@@ -75,7 +75,7 @@ export default function ApplyPage() {
               </div>
               <h3 className="mt-6 text-xl font-bold">Identify an opportunity</h3>
               <p className="mt-3 leading-relaxed text-slate-600">
-                We'll examine how potential customers find your business and
+                We&apos;ll examine how potential customers find your business and
                 move from discovering you to making an enquiry.
               </p>
             </div>
@@ -86,8 +86,8 @@ export default function ApplyPage() {
               </div>
               <h3 className="mt-6 text-xl font-bold">Agree on one improvement</h3>
               <p className="mt-3 leading-relaxed text-slate-600">
-                We'll discuss the opportunity, agree on a realistic scope, and
-                make sure you're comfortable with the proposed work.
+                We&apos;ll discuss the opportunity, agree on a realistic scope, and
+                make sure you&apos;re comfortable with the proposed work.
               </p>
             </div>
 
@@ -97,7 +97,7 @@ export default function ApplyPage() {
               </div>
               <h3 className="mt-6 text-xl font-bold">Put it into action</h3>
               <p className="mt-3 leading-relaxed text-slate-600">
-                We'll work on the agreed improvement during your seven-day
+                We&apos;ll work on the agreed improvement during your seven-day
                 trial and explain what was changed and why.
               </p>
             </div>
@@ -116,7 +116,7 @@ export default function ApplyPage() {
               Focus on what is holding your customer journey back.
             </h2>
             <p className="mt-5 leading-relaxed text-slate-600">
-              More website traffic isn't always the answer. Sometimes the
+              More website traffic isn&apos;t always the answer. Sometimes the
               biggest opportunity is helping the right people find you, trust
               you, and take the next step.
             </p>
@@ -167,11 +167,11 @@ export default function ApplyPage() {
           </h2>
           <p className="mt-5 text-lg leading-relaxed text-slate-600">
             We believe in honest recommendations, clear communication, and
-            measurable improvements. We won't promise overnight rankings,
-            guaranteed leads, or results we can't control.
+            measurable improvements. We won&apos;t promise overnight rankings,
+            guaranteed leads, or results we can&apos;t control.
           </p>
           <p className="mt-4 leading-relaxed text-slate-600">
-            Before any work begins, we'll agree on what's included in the
+            Before any work begins, we&apos;ll agree on what&apos;s included in the
             trial. There is no obligation to continue after the seven days.
           </p>
         </div>
@@ -185,11 +185,11 @@ export default function ApplyPage() {
           </p>
 
           <h2 className="mx-auto mt-4 max-w-2xl text-3xl font-extrabold tracking-tight sm:text-4xl">
-            Let's see where your business can improve.
+            Let&apos;s see where your business can improve.
           </h2>
 
           <p className="mx-auto mt-5 max-w-xl leading-relaxed text-purple-100/80">
-            Book a free 30-minute conversation. We'll discuss your business,
+            Book a free 30-minute conversation. We&apos;ll discuss your business,
             understand your goals, and explore whether the trial is a good fit.
           </p>
 

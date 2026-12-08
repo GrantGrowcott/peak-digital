@@ -154,12 +154,13 @@ export default function Home() {
                   Apply for a free 7-day trial
                   <ArrowIcon />
                 </Link>
-                <Link
+                <a
                   href="#approach"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
                 >
                   See how it works
-                </Link>
+                  <ArrowIcon />
+                </a>
               </div>
 
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-purple-100/70">
@@ -645,7 +646,7 @@ export default function Home() {
               Want to understand whether the trial is suitable for your business? Get in touch and we can discuss it.
             </p>
             <Link
-              href="/contact"
+              href="/Contact"
               className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5"
             >
               Contact Peak Digital <ArrowIcon />
