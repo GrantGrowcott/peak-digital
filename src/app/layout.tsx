@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 import { Montserrat } from "next/font/google";
 import "./globals.css";
@@ -23,20 +24,28 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" data-scroll-behavior="smooth" className={montserrat.variable}>
+    <html
+      lang="en"
+      data-scroll-behavior="smooth"
+      className={montserrat.variable}
+    >
       <body className="antialiased">
         <NavBar />
         {children}
         <Footer />
 
-        {/* Google Analytics */}
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-HVBMNXYXJZ" strategy="afterInteractive" />
-        <Script id="gtag-init" strategy="afterInteractive">
+        {/* Google Analytics 4 */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-ELRKP6FH7X"
+          strategy="afterInteractive"
+        />
+
+        <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
+            function gtag(){window.dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-HVBMNXYXJZ');
+            gtag('config', 'G-ELRKP6FH7X');
           `}
         </Script>
       </body>

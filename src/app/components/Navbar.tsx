@@ -20,7 +20,7 @@ export default function NavBar() {
         </Link>
 
         {/* Desktop navigation */}
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden items-center gap-7 md:flex">
           <Link
             href="/#approach"
             className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
@@ -50,6 +50,13 @@ export default function NavBar() {
           </Link>
 
           <Link
+            href="/contact"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
+            Contact
+          </Link>
+
+          <Link
             href="/apply"
             className="rounded-full bg-purple-600 px-6 py-3 text-sm font-semibold text-white shadow-md transition-all hover:-translate-y-0.5 hover:bg-purple-700 hover:shadow-lg"
           >
@@ -69,6 +76,7 @@ export default function NavBar() {
 
             <div className="absolute inset-x-0 top-full z-50 border-t border-slate-200 bg-white px-6 py-6 shadow-xl">
               <div className="mx-auto flex max-w-7xl flex-col gap-2">
+
                 <Link
                   href="/#approach"
                   className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
@@ -95,6 +103,13 @@ export default function NavBar() {
                   className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   FAQ
+                </Link>
+
+                <Link
+                  href="/contact"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  Contact
                 </Link>
 
                 <Link
