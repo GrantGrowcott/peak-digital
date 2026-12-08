@@ -43,7 +43,7 @@ export default function NavBar() {
           </Link>
 
           <Link
-            href="/contact"
+            href="/Contact"
             className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
           >
             Contact
@@ -98,7 +98,7 @@ export default function NavBar() {
                 </Link>
 
                 <Link
-                  href="/contact"
+                  href="/Contact"
                   className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   Contact
