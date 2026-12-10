@@ -10,6 +10,21 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+
+  async redirects() {
+    return [
+      {
+        source: "/Services",
+        destination: "/#services",
+        permanent: true,
+      },
+      {
+        source: "/Contact",
+        destination: "/contact",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
