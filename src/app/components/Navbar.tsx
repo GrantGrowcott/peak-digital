@@ -3,11 +3,34 @@ import Image from "next/image";
 import Link from "next/link";
 import TrackedLink from "./TrackedLink";
 
+const serviceLinks = [
+  {
+    title: "Local SEO & Visibility",
+    description: "Improve your presence in Google Search and Maps.",
+    href: "/local-seo-hamilton",
+  },
+  {
+    title: "Google Business Profile Optimization",
+    description: "Strengthen your Google Business Profile.",
+    href: "/google-business-profile-optimization-hamilton",
+  },
+  {
+    title: "Website & Landing Page Optimization",
+    description: "Improve your website and landing pages.",
+    href: "/website-optimization-hamilton",
+  },
+  {
+    title: "Enquiry & Booking Optimization",
+    description: "Make it easier for customers to contact or book you.",
+    href: "/booking-optimization-hamilton",
+  },
+];
+
 export default function NavBar() {
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200 bg-white shadow-sm">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-3">
-        {/* Full logo */}
+        {/* Logo */}
         <Link href="/" className="flex shrink-0 items-center">
           <Image
             src="/logo.svg"
@@ -28,19 +51,56 @@ export default function NavBar() {
             How It Works
           </Link>
 
-          <Link
-            href="/#services"
-            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
-          >
-            Services
-          </Link>
+          {/* Services dropdown */}
+          <div className="group relative">
+            <button
+              type="button"
+              className="flex items-center gap-2 py-3 text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+              aria-haspopup="true"
+            >
+              Services
+              <svg
+                className="h-4 w-4 transition-transform duration-200 group-hover:rotate-180 group-focus-within:rotate-180"
+                viewBox="0 0 20 20"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="m5 7 5 5 5-5"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </button>
 
-          <Link
-            href="/local-seo-hamilton"
-            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
-          >
-            Local SEO
-          </Link>
+            <div className="invisible absolute left-1/2 top-full z-50 w-80 -translate-x-1/2 translate-y-2 rounded-2xl border border-slate-200 bg-white p-3 opacity-0 shadow-xl shadow-slate-900/10 transition-all duration-200 group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100">
+              <div className="mb-2 px-3 py-2">
+                <p className="text-xs font-semibold uppercase tracking-wider text-purple-600">
+                  Our Services
+                </p>
+                <p className="mt-1 text-xs text-slate-500">
+                  Helping local businesses attract more customers.
+                </p>
+              </div>
+
+              {serviceLinks.map((service) => (
+                <Link
+                  key={service.href}
+                  href={service.href}
+                  className="block rounded-xl px-3 py-3 transition-colors hover:bg-purple-50"
+                >
+                  <span className="block text-sm font-semibold text-[#21152f]">
+                    {service.title}
+                  </span>
+                  <span className="mt-1 block text-xs leading-5 text-slate-500">
+                    {service.description}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
 
           <Link
             href="/#about"
@@ -87,42 +147,55 @@ export default function NavBar() {
               <div className="mx-auto flex max-w-7xl flex-col gap-2">
                 <Link
                   href="/#approach"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                  className="rounded-lg px-4 py-3 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   How It Works
                 </Link>
 
-                <Link
-                  href="/#services"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
-                >
-                  Services
-                </Link>
+                {/* Mobile services dropdown */}
+                <details className="group/services">
+                  <summary className="flex cursor-pointer list-none items-center justify-between rounded-lg px-4 py-3 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600">
+                    Services
+                    <span className="text-sm transition-transform duration-200 group-open/services:rotate-180">
+                      ▼
+                    </span>
+                  </summary>
 
-                <Link
-                  href="/local-seo-hamilton"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
-                >
-                  Local SEO
-                </Link>
+                  <div className="ml-4 border-l-2 border-purple-100 py-2 pl-3">
+                    {serviceLinks.map((service) => (
+                      <Link
+                        key={service.href}
+                        href={service.href}
+                        className="block rounded-lg px-3 py-3 transition hover:bg-purple-50"
+                      >
+                        <span className="block text-sm font-semibold text-[#21152f]">
+                          {service.title}
+                        </span>
+                        <span className="mt-1 block text-xs leading-5 text-slate-500">
+                          {service.description}
+                        </span>
+                      </Link>
+                    ))}
+                  </div>
+                </details>
 
                 <Link
                   href="/#about"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                  className="rounded-lg px-4 py-3 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   About
                 </Link>
 
                 <Link
                   href="/#faq"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                  className="rounded-lg px-4 py-3 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   FAQ
                 </Link>
 
                 <Link
                   href="/Contact"
-                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                  className="rounded-lg px-4 py-3 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   Contact
                 </Link>
