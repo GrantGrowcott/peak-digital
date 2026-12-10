@@ -18,11 +18,6 @@ const nextConfig: NextConfig = {
         destination: "/#services",
         permanent: true,
       },
-      {
-        source: "/Contact",
-        destination: "/contact",
-        permanent: true,
-      },
     ];
   },
 };
