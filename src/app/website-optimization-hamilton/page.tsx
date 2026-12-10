@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -39,8 +38,7 @@ const services = [
   {
     number: "05",
     title: "Enquiry Forms & Calls to Action",
-    description:
-      "Make it clear how visitors can contact your business, request information or book an appointment.",
+    description: "Make it clear how visitors can contact your business, request information or book an appointment.",
   },
   {
     number: "06",
@@ -72,8 +70,7 @@ const process = [
   {
     number: "04",
     title: "Measure & Improve",
-    description:
-      "We monitor relevant performance indicators and use the results to identify further opportunities.",
+    description: "We monitor relevant performance indicators and use the results to identify further opportunities.",
   },
 ];
 
@@ -107,12 +104,7 @@ const faqs = [
 
 function ArrowIcon() {
   return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 24"
-      fill="none"
-      className="h-4 w-4"
-    >
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-4 w-4">
       <path
         d="M5 12h14m-6-6 6 6-6 6"
         stroke="currentColor"
@@ -142,10 +134,9 @@ export default function WebsiteOptimizationPage() {
             </h1>
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-              Your website should do more than simply exist online. Peak
-              Digital helps Hamilton businesses improve their website
-              experience, strengthen search visibility and make it easier for
-              potential customers to take action.
+              Your website should do more than simply exist online. Peak Digital helps Hamilton businesses improve their
+              website experience, strengthen search visibility and make it easier for potential customers to take
+              action.
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -170,12 +161,8 @@ export default function WebsiteOptimizationPage() {
             <div className="rounded-3xl border border-purple-100 bg-white p-5 shadow-2xl shadow-purple-900/10 sm:p-8">
               <div className="mb-6 flex items-center justify-between border-b border-slate-100 pb-4">
                 <div>
-                  <p className="text-sm font-semibold text-slate-900">
-                    Website Performance
-                  </p>
-                  <p className="mt-1 text-xs text-slate-500">
-                    Areas to review and improve
-                  </p>
+                  <p className="text-sm font-semibold text-slate-900">Website Performance</p>
+                  <p className="mt-1 text-xs text-slate-500">Areas to review and improve</p>
                 </div>
                 <div className="rounded-full bg-purple-50 px-3 py-1 text-xs font-semibold text-purple-700">
                   Optimization
@@ -197,9 +184,7 @@ export default function WebsiteOptimizationPage() {
                     <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-purple-100 text-sm font-bold text-purple-700">
                       ✓
                     </div>
-                    <span className="text-sm font-semibold text-slate-800">
-                      {title}
-                    </span>
+                    <span className="text-sm font-semibold text-slate-800">{title}</span>
                   </div>
                   <span className="text-xs text-slate-500">{category}</span>
                 </div>
@@ -213,21 +198,17 @@ export default function WebsiteOptimizationPage() {
       {/* Introduction */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            More Than Just a Website
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">More Than Just a Website</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             A better website experience can support your entire marketing strategy.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            Your website is often where potential customers decide whether
-            they want to work with your business. If important information is
-            difficult to find, service pages are unclear or contacting you
-            takes too many steps, opportunities can be lost.
+            Your website is often where potential customers decide whether they want to work with your business. If
+            important information is difficult to find, service pages are unclear or contacting you takes too many
+            steps, opportunities can be lost.
           </p>
           <p className="mt-4 leading-7 text-slate-600">
-            We focus on practical improvements that make your website easier
-            to discover, understand and use.
+            We focus on practical improvements that make your website easier to discover, understand and use.
           </p>
         </div>
       </section>
@@ -236,16 +217,13 @@ export default function WebsiteOptimizationPage() {
       <section className="bg-slate-50 py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-              What We Improve
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">What We Improve</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
               Website optimization services
             </h2>
             <p className="mt-5 leading-7 text-slate-600">
-              Every business has different priorities. We identify the
-              improvements that make the most sense for your website and
-              customer acquisition goals.
+              Every business has different priorities. We identify the improvements that make the most sense for your
+              website and customer acquisition goals.
             </p>
           </div>
 
@@ -255,15 +233,17 @@ export default function WebsiteOptimizationPage() {
                 key={service.number}
                 className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-900/5"
               >
-                <p className="text-sm font-bold tracking-widest text-purple-700">
-                  {service.number}
-                </p>
-                <h3 className="mt-5 text-xl font-bold text-slate-950">
-                  {service.title}
-                </h3>
-                <p className="mt-4 leading-7 text-slate-600">
-                  {service.description}
-                </p>
+                <p className="text-sm font-bold tracking-widest text-purple-700">{service.number}</p>
+                <h3 className="mt-5 text-xl font-bold text-slate-950">{service.title}</h3>
+                {service.number === "05" && (
+                  <Link
+                    href="/booking-optimization-hamilton"
+                    className="mt-5 inline-flex items-center gap-2 font-semibold text-purple-700 transition hover:gap-3"
+                  >
+                    Explore Booking & Enquiry Optimization
+                    <ArrowIcon />
+                  </Link>
+                )}
               </div>
             ))}
           </div>
@@ -273,9 +253,7 @@ export default function WebsiteOptimizationPage() {
       {/* Process */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Our Approach
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Our Approach</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             A practical process focused on meaningful improvements.
           </h2>
@@ -287,12 +265,8 @@ export default function WebsiteOptimizationPage() {
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 font-bold text-purple-700">
                 {step.number}
               </div>
-              <h3 className="text-lg font-bold text-slate-950">
-                {step.title}
-              </h3>
-              <p className="mt-3 leading-7 text-slate-600">
-                {step.description}
-              </p>
+              <h3 className="text-lg font-bold text-slate-950">{step.title}</h3>
+              <p className="mt-3 leading-7 text-slate-600">{step.description}</p>
             </div>
           ))}
         </div>
@@ -309,10 +283,9 @@ export default function WebsiteOptimizationPage() {
               Your website and local SEO should work together.
             </h2>
             <p className="mt-5 leading-8 text-purple-100/80">
-              Improving your website is one part of building a stronger local
-              search presence. Your service pages, website content and Google
-              Business Profile should all help potential customers discover
-              your business and understand what you offer.
+              Improving your website is one part of building a stronger local search presence. Your service pages,
+              website content and Google Business Profile should all help potential customers discover your business and
+              understand what you offer.
             </p>
             <Link
               href="/local-seo-hamilton"
@@ -336,9 +309,7 @@ export default function WebsiteOptimizationPage() {
                   </div>
                   <div>
                     <h3 className="font-semibold text-white">{title}</h3>
-                    <p className="mt-1 text-sm leading-6 text-purple-100/70">
-                      {description}
-                    </p>
+                    <p className="mt-1 text-sm leading-6 text-purple-100/70">{description}</p>
                   </div>
                 </div>
               ))}
@@ -350,37 +321,29 @@ export default function WebsiteOptimizationPage() {
       {/* Engagement */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Flexible Engagement
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Flexible Engagement</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Start with the improvements your business needs.
           </h2>
           <p className="mt-6 leading-8 text-slate-600">
-            Some businesses need a one-time website improvement project.
-            Others benefit from ongoing work as their services, competition
-            and marketing goals evolve. We can discuss the right scope before
-            getting started.
+            Some businesses need a one-time website improvement project. Others benefit from ongoing work as their
+            services, competition and marketing goals evolve. We can discuss the right scope before getting started.
           </p>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-slate-200 p-8">
-            <h3 className="text-xl font-bold text-slate-950">
-              One-Time Projects
-            </h3>
+            <h3 className="text-xl font-bold text-slate-950">One-Time Projects</h3>
             <p className="mt-4 leading-7 text-slate-600">
-              For businesses that want to address specific website issues,
-              improve existing pages or create a focused landing page.
+              For businesses that want to address specific website issues, improve existing pages or create a focused
+              landing page.
             </p>
           </div>
           <div className="rounded-2xl border border-slate-200 p-8">
-            <h3 className="text-xl font-bold text-slate-950">
-              Ongoing Optimization
-            </h3>
+            <h3 className="text-xl font-bold text-slate-950">Ongoing Optimization</h3>
             <p className="mt-4 leading-7 text-slate-600">
-              For businesses looking for continued improvements to their
-              website, search visibility and enquiry experience.
+              For businesses looking for continued improvements to their website, search visibility and enquiry
+              experience.
             </p>
           </div>
         </div>
@@ -396,9 +359,8 @@ export default function WebsiteOptimizationPage() {
             See what could be improved on your website.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-600">
-            We can agree on one focused improvement to work on during your
-            free 7-day trial. The scope is agreed in advance, with no cost or
-            obligation to continue.
+            We can agree on one focused improvement to work on during your free 7-day trial. The scope is agreed in
+            advance, with no cost or obligation to continue.
           </p>
           <Link
             href="/apply"
@@ -413,9 +375,7 @@ export default function WebsiteOptimizationPage() {
       {/* FAQs */}
       <section className="mx-auto max-w-4xl px-6 py-20 md:py-24">
         <div className="text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Frequently Asked Questions
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Frequently Asked Questions</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Website optimization questions
           </h2>
@@ -424,9 +384,7 @@ export default function WebsiteOptimizationPage() {
         <div className="mt-12 divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((faq) => (
             <div key={faq.question} className="py-6">
-              <h3 className="text-lg font-bold text-slate-950">
-                {faq.question}
-              </h3>
+              <h3 className="text-lg font-bold text-slate-950">{faq.question}</h3>
               <p className="mt-3 leading-7 text-slate-600">{faq.answer}</p>
             </div>
           ))}
@@ -440,9 +398,8 @@ export default function WebsiteOptimizationPage() {
             Make your website work harder for your business.
           </h2>
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
-            Whether you need to improve an existing website or create a
-            focused landing page, let&apos;s identify the opportunities that
-            matter most.
+            Whether you need to improve an existing website or create a focused landing page, let&apos;s identify the
+            opportunities that matter most.
           </p>
           <Link
             href="/contact"

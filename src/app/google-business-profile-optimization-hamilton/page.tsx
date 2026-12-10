@@ -5,6 +5,9 @@ export const metadata = {
   title: "Google Business Profile Optimization Hamilton | Peak Digital",
   description:
     "Improve your Google Business Profile and attract more local customers in Hamilton. Peak Digital helps businesses strengthen Google Maps visibility, reviews and customer enquiries.",
+    alternates: {
+  canonical: "https://peakdigital.ca/google-business-profile-optimization-hamilton",
+},
 };
 
 const services = [

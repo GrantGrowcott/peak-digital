@@ -1,4 +1,3 @@
-
 import type { Metadata } from "next";
 import Link from "next/link";
 
@@ -112,12 +111,7 @@ const faqs = [
 
 function ArrowIcon() {
   return (
-    <svg
-      aria-hidden="true"
-      viewBox="0 0 24 24"
-      fill="none"
-      className="h-4 w-4"
-    >
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-4 w-4">
       <path
         d="M5 12h14m-6-6 6 6-6 6"
         stroke="currentColor"
@@ -147,10 +141,9 @@ export default function BookingOptimizationPage() {
             </h1>
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
-              Getting visitors to your website is only part of the process.
-              Peak Digital helps Hamilton businesses improve their enquiry
-              forms, booking journeys and website experience so potential
-              customers can take the next step with less friction.
+              Getting visitors to your website is only part of the process. Peak Digital helps Hamilton businesses
+              improve their enquiry forms, booking journeys and website experience so potential customers can take the
+              next step with less friction.
             </p>
 
             <div className="mt-9 flex flex-col gap-4 sm:flex-row">
@@ -175,12 +168,8 @@ export default function BookingOptimizationPage() {
           <div className="relative">
             <div className="rounded-3xl border border-purple-100 bg-white p-6 shadow-2xl shadow-purple-900/10 sm:p-8">
               <div className="mb-7">
-                <p className="text-sm font-semibold text-slate-900">
-                  The Customer Journey
-                </p>
-                <p className="mt-1 text-xs text-slate-500">
-                  From discovering your business to taking action
-                </p>
+                <p className="text-sm font-semibold text-slate-900">The Customer Journey</p>
+                <p className="mt-1 text-xs text-slate-500">From discovering your business to taking action</p>
               </div>
 
               <div className="space-y-4">
@@ -211,16 +200,10 @@ export default function BookingOptimizationPage() {
                       {step.number}
                     </div>
                     <div className="flex-1 rounded-xl bg-slate-50 p-4">
-                      <h3 className="font-semibold text-slate-900">
-                        {step.title}
-                      </h3>
-                      <p className="mt-1 text-sm leading-6 text-slate-600">
-                        {step.description}
-                      </p>
+                      <h3 className="font-semibold text-slate-900">{step.title}</h3>
+                      <p className="mt-1 text-sm leading-6 text-slate-600">{step.description}</p>
                     </div>
-                    {index !== 3 && (
-                      <div className="absolute left-[21px] top-11 h-4 w-px bg-purple-200" />
-                    )}
+                    {index !== 3 && <div className="absolute left-[21px] top-11 h-4 w-px bg-purple-200" />}
                   </div>
                 ))}
               </div>
@@ -233,21 +216,17 @@ export default function BookingOptimizationPage() {
       {/* Introduction */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Make Every Step Count
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Make Every Step Count</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             More visitors don&apos;t automatically mean more customers.
           </h2>
           <p className="mt-6 text-lg leading-8 text-slate-600">
-            A potential customer might find your business, visit your website
-            and even be interested in your services, but still leave without
-            contacting you.
+            A potential customer might find your business, visit your website and even be interested in your services,
+            but still leave without contacting you.
           </p>
           <p className="mt-4 leading-7 text-slate-600">
-            Sometimes the problem isn&apos;t visibility. It is what happens after
-            someone arrives. We look for practical ways to make the journey
-            from interest to enquiry clearer and easier.
+            Sometimes the problem isn&apos;t visibility. It is what happens after someone arrives. We look for practical
+            ways to make the journey from interest to enquiry clearer and easier.
           </p>
         </div>
       </section>
@@ -256,15 +235,13 @@ export default function BookingOptimizationPage() {
       <section className="bg-slate-50 py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-              What We Improve
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">What We Improve</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
               Enquiry and booking optimization services
             </h2>
             <p className="mt-5 leading-7 text-slate-600">
-              We review the customer journey and prioritize improvements that
-              make it easier for potential customers to take action.
+              We review the customer journey and prioritize improvements that make it easier for potential customers to
+              take action.
             </p>
           </div>
 
@@ -274,15 +251,9 @@ export default function BookingOptimizationPage() {
                 key={service.number}
                 className="rounded-2xl border border-slate-200 bg-white p-7 transition hover:-translate-y-1 hover:border-purple-200 hover:shadow-xl hover:shadow-purple-900/5"
               >
-                <p className="text-sm font-bold tracking-widest text-purple-700">
-                  {service.number}
-                </p>
-                <h3 className="mt-5 text-xl font-bold text-slate-950">
-                  {service.title}
-                </h3>
-                <p className="mt-4 leading-7 text-slate-600">
-                  {service.description}
-                </p>
+                <p className="text-sm font-bold tracking-widest text-purple-700">{service.number}</p>
+                <h3 className="mt-5 text-xl font-bold text-slate-950">{service.title}</h3>
+                <p className="mt-4 leading-7 text-slate-600">{service.description}</p>
               </div>
             ))}
           </div>
@@ -292,16 +263,13 @@ export default function BookingOptimizationPage() {
       {/* Process */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Our Approach
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Our Approach</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Improve the journey, not just the button.
           </h2>
           <p className="mt-5 leading-7 text-slate-600">
-            Effective conversion improvements start with understanding what
-            potential customers experience from their first visit to their
-            final enquiry.
+            Effective conversion improvements start with understanding what potential customers experience from their
+            first visit to their final enquiry.
           </p>
         </div>
 
@@ -311,12 +279,8 @@ export default function BookingOptimizationPage() {
               <div className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 font-bold text-purple-700">
                 {step.number}
               </div>
-              <h3 className="text-lg font-bold text-slate-950">
-                {step.title}
-              </h3>
-              <p className="mt-3 leading-7 text-slate-600">
-                {step.description}
-              </p>
+              <h3 className="text-lg font-bold text-slate-950">{step.title}</h3>
+              <p className="mt-3 leading-7 text-slate-600">{step.description}</p>
             </div>
           ))}
         </div>
@@ -333,22 +297,21 @@ export default function BookingOptimizationPage() {
               Make it easier for customers to take the next step.
             </h2>
             <p className="mt-5 leading-8 text-purple-100/80">
-              For clinics and appointment-based businesses, the booking
-              experience is an important part of the customer journey.
-              Potential customers may want to compare treatments, understand
-              what to expect or review their options before booking.
+              For clinics and appointment-based businesses, the booking experience is an important part of the customer
+              journey. Potential customers may want to compare treatments, understand what to expect or review their
+              options before booking.
             </p>
-            <p className="mt-4 leading-8 text-purple-100/80">
-              Clear service information, visible contact options and a
-              straightforward booking process can help make that experience
-              easier.
-            </p>
+            <Link
+              href="/google-business-profile-optimization-hamilton"
+              className="mt-6 inline-flex items-center gap-2 font-semibold text-white transition hover:text-purple-200"
+            >
+              Explore Google Business Profile Optimization
+              <ArrowIcon />
+            </Link>
           </div>
 
           <div className="rounded-3xl border border-white/10 bg-white/5 p-8">
-            <h3 className="text-xl font-bold text-white">
-              Areas worth reviewing
-            </h3>
+            <h3 className="text-xl font-bold text-white">Areas worth reviewing</h3>
             <div className="mt-6 space-y-4">
               {[
                 "Treatment and service information",
@@ -373,16 +336,13 @@ export default function BookingOptimizationPage() {
       {/* Measurement */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Measure What Matters
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Measure What Matters</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Understand what visitors actually do.
           </h2>
           <p className="mt-6 leading-8 text-slate-600">
-            Website traffic is useful, but it doesn&apos;t tell the whole story.
-            Tracking meaningful actions can help businesses understand
-            whether their website is generating opportunities.
+            Website traffic is useful, but it doesn&apos;t tell the whole story. Tracking meaningful actions can help
+            businesses understand whether their website is generating opportunities.
           </p>
         </div>
 
@@ -393,22 +353,16 @@ export default function BookingOptimizationPage() {
             ["Contact Actions", "Measure clicks on phone numbers and email links."],
             ["Conversion Trends", "Monitor how key actions change over time."],
           ].map(([title, description]) => (
-            <div
-              key={title}
-              className="rounded-2xl border border-slate-200 p-6"
-            >
+            <div key={title} className="rounded-2xl border border-slate-200 p-6">
               <h3 className="font-bold text-slate-950">{title}</h3>
-              <p className="mt-3 text-sm leading-7 text-slate-600">
-                {description}
-              </p>
+              <p className="mt-3 text-sm leading-7 text-slate-600">{description}</p>
             </div>
           ))}
         </div>
 
         <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-6 text-slate-500">
-          Available tracking depends on the website, booking platform and
-          access to relevant analytics data. A booking button click does not
-          necessarily mean an appointment was completed.
+          Available tracking depends on the website, booking platform and access to relevant analytics data. A booking
+          button click does not necessarily mean an appointment was completed.
         </p>
       </section>
 
@@ -416,15 +370,13 @@ export default function BookingOptimizationPage() {
       <section className="bg-slate-50 py-20 md:py-24">
         <div className="mx-auto max-w-7xl px-6">
           <div className="mx-auto max-w-3xl text-center">
-            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-              A Connected Approach
-            </p>
+            <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">A Connected Approach</p>
             <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
               Bring more of your customer acquisition strategy together.
             </h2>
             <p className="mt-5 leading-7 text-slate-600">
-              Attracting the right visitors, providing a strong website
-              experience and making it easy to enquire all work together.
+              Attracting the right visitors, providing a strong website experience and making it easy to enquire all
+              work together.
             </p>
           </div>
 
@@ -433,12 +385,9 @@ export default function BookingOptimizationPage() {
               href="/local-seo-hamilton"
               className="group rounded-2xl border border-slate-200 bg-white p-8 transition hover:border-purple-200 hover:shadow-lg"
             >
-              <h3 className="text-xl font-bold text-slate-950">
-                Local SEO & Visibility
-              </h3>
+              <h3 className="text-xl font-bold text-slate-950">Local SEO & Visibility</h3>
               <p className="mt-3 leading-7 text-slate-600">
-                Help potential customers discover your business through
-                Google Search and Google Maps.
+                Help potential customers discover your business through Google Search and Google Maps.
               </p>
               <span className="mt-5 inline-flex items-center gap-2 font-semibold text-purple-700">
                 Explore Local SEO <ArrowIcon />
@@ -449,9 +398,7 @@ export default function BookingOptimizationPage() {
               href="/website-optimization-hamilton"
               className="group rounded-2xl border border-slate-200 bg-white p-8 transition hover:border-purple-200 hover:shadow-lg"
             >
-              <h3 className="text-xl font-bold text-slate-950">
-                Website Optimization
-              </h3>
+              <h3 className="text-xl font-bold text-slate-950">Website Optimization</h3>
               <p className="mt-3 leading-7 text-slate-600">
                 Improve your website&apos;s structure, content and user experience.
               </p>
@@ -466,37 +413,29 @@ export default function BookingOptimizationPage() {
       {/* Engagement */}
       <section className="mx-auto max-w-7xl px-6 py-20 md:py-24">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Flexible Engagement
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Flexible Engagement</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Start with the improvements that matter most.
           </h2>
           <p className="mt-6 leading-8 text-slate-600">
-            Some businesses need a one-time improvement to a form or booking
-            journey. Others benefit from ongoing website and conversion
-            optimization. We&apos;ll discuss your goals and agree on a clear scope
-            before starting.
+            Some businesses need a one-time improvement to a form or booking journey. Others benefit from ongoing
+            website and conversion optimization. We&apos;ll discuss your goals and agree on a clear scope before
+            starting.
           </p>
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2">
           <div className="rounded-2xl border border-slate-200 p-8">
-            <h3 className="text-xl font-bold text-slate-950">
-              One-Time Projects
-            </h3>
+            <h3 className="text-xl font-bold text-slate-950">One-Time Projects</h3>
             <p className="mt-4 leading-7 text-slate-600">
-              For businesses looking to improve a specific form, booking
-              process or customer journey.
+              For businesses looking to improve a specific form, booking process or customer journey.
             </p>
           </div>
           <div className="rounded-2xl border border-slate-200 p-8">
-            <h3 className="text-xl font-bold text-slate-950">
-              Ongoing Optimization
-            </h3>
+            <h3 className="text-xl font-bold text-slate-950">Ongoing Optimization</h3>
             <p className="mt-4 leading-7 text-slate-600">
-              For businesses that want to continuously review and improve
-              their website&apos;s ability to generate enquiries.
+              For businesses that want to continuously review and improve their website&apos;s ability to generate
+              enquiries.
             </p>
           </div>
         </div>
@@ -512,9 +451,8 @@ export default function BookingOptimizationPage() {
             Find out where your customer journey could improve.
           </h2>
           <p className="mx-auto mt-6 max-w-2xl leading-8 text-slate-600">
-            We can agree on one focused improvement to work on during your
-            free 7-day trial. The scope is agreed in advance, with no cost or
-            obligation to continue.
+            We can agree on one focused improvement to work on during your free 7-day trial. The scope is agreed in
+            advance, with no cost or obligation to continue.
           </p>
           <Link
             href="/apply"
@@ -529,9 +467,7 @@ export default function BookingOptimizationPage() {
       {/* FAQs */}
       <section className="mx-auto max-w-4xl px-6 py-20 md:py-24">
         <div className="text-center">
-          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">
-            Frequently Asked Questions
-          </p>
+          <p className="text-sm font-semibold uppercase tracking-[0.2em] text-purple-700">Frequently Asked Questions</p>
           <h2 className="mt-4 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">
             Enquiry and booking questions
           </h2>
@@ -540,9 +476,7 @@ export default function BookingOptimizationPage() {
         <div className="mt-12 divide-y divide-slate-200 border-y border-slate-200">
           {faqs.map((faq) => (
             <div key={faq.question} className="py-6">
-              <h3 className="text-lg font-bold text-slate-950">
-                {faq.question}
-              </h3>
+              <h3 className="text-lg font-bold text-slate-950">{faq.question}</h3>
               <p className="mt-3 leading-7 text-slate-600">{faq.answer}</p>
             </div>
           ))}
@@ -556,8 +490,8 @@ export default function BookingOptimizationPage() {
             Make it easier for customers to choose your business.
           </h2>
           <p className="mx-auto mt-5 max-w-2xl leading-8 text-slate-300">
-            Let&apos;s review your website&apos;s enquiry and booking experience and
-            identify practical ways to improve it.
+            Let&apos;s review your website&apos;s enquiry and booking experience and identify practical ways to improve
+            it.
           </p>
           <Link
             href="/contact"

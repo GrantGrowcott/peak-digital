@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-
 export const metadata = {
   title: "Local SEO Hamilton | Get More Customers from Google | Peak Digital",
   description:
@@ -10,13 +9,11 @@ export const metadata = {
   },
 };
 
-
 const services = [
   {
     number: "01",
     title: "Google Business Profile & Maps",
-    description:
-      "Improve how your business appears when nearby customers search for the services you offer.",
+    description: "Improve how your business appears when nearby customers search for the services you offer.",
     items: [
       "Business categories, services and information",
       "Profile content and photo opportunities",
@@ -167,13 +164,7 @@ function ArrowIcon({ diagonal = false }: { diagonal?: boolean }) {
 function CheckIcon() {
   return (
     <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5 shrink-0">
-      <path
-        d="m5 12 4 4L19 6"
-        stroke="currentColor"
-        strokeWidth="2"
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
+      <path d="m5 12 4 4L19 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
     </svg>
   );
 }
@@ -222,9 +213,15 @@ export default function LocalSeoHamiltonPage() {
               </div>
 
               <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm text-purple-100/70">
-                <span className="flex items-center gap-2"><CheckIcon /> No-cost trial</span>
-                <span className="flex items-center gap-2"><CheckIcon /> No obligation</span>
-                <span className="flex items-center gap-2"><CheckIcon /> One focused improvement</span>
+                <span className="flex items-center gap-2">
+                  <CheckIcon /> No-cost trial
+                </span>
+                <span className="flex items-center gap-2">
+                  <CheckIcon /> No obligation
+                </span>
+                <span className="flex items-center gap-2">
+                  <CheckIcon /> One focused improvement
+                </span>
               </div>
             </div>
 
@@ -238,8 +235,15 @@ export default function LocalSeoHamiltonPage() {
                     <span>services your customers are searching for</span>
                   </div>
                   <div className="mt-5 space-y-3">
-                    {["Your business gets discovered", "Customers explore your services", "A potential customer contacts you"].map((item, index) => (
-                      <div key={item} className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#21152f]/60 p-4">
+                    {[
+                      "Your business gets discovered",
+                      "Customers explore your services",
+                      "A potential customer contacts you",
+                    ].map((item, index) => (
+                      <div
+                        key={item}
+                        className="flex items-center gap-3 rounded-xl border border-white/10 bg-[#21152f]/60 p-4"
+                      >
                         <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-purple-400/20 text-sm font-bold text-purple-200">
                           0{index + 1}
                         </span>
@@ -267,13 +271,16 @@ export default function LocalSeoHamiltonPage() {
       <section className="relative bg-[#faf8fc] px-6 py-20 lg:px-10 lg:py-28">
         <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-2 lg:items-center">
           <div>
-            <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-600">Your local visibility matters</p>
+            <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-600">
+              Your local visibility matters
+            </p>
             <h2 className="mt-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl">
               Your next customer could be searching for you right now.
             </h2>
             <p className="mt-6 max-w-xl text-lg leading-8 text-gray-600">
               Potential customers use Google to discover local businesses, compare providers and decide who to contact.
-              But simply having a website or Google Business Profile doesn&apos;t mean your business will appear when it matters.
+              But simply having a website or Google Business Profile doesn&apos;t mean your business will appear when it
+              matters.
             </p>
           </div>
 
@@ -287,14 +294,22 @@ export default function LocalSeoHamiltonPage() {
               <div
                 key={title}
                 className={`rounded-3xl p-7 shadow-lg shadow-purple-900/5 ${
-                  index === 1 ? "bg-[#2b1c3a] text-white" : index === 3 ? "bg-gradient-to-br from-purple-600 to-fuchsia-600 text-white" : "bg-white"
+                  index === 1
+                    ? "bg-[#2b1c3a] text-white"
+                    : index === 3
+                      ? "bg-gradient-to-br from-purple-600 to-fuchsia-600 text-white"
+                      : "bg-white"
                 }`}
               >
-                <div className={`mb-5 flex h-11 w-11 items-center justify-center rounded-xl ${index === 1 ? "bg-purple-400/20 text-purple-200" : index === 3 ? "bg-white/15 text-white" : "bg-purple-100 text-purple-700"}`}>
+                <div
+                  className={`mb-5 flex h-11 w-11 items-center justify-center rounded-xl ${index === 1 ? "bg-purple-400/20 text-purple-200" : index === 3 ? "bg-white/15 text-white" : "bg-purple-100 text-purple-700"}`}
+                >
                   <span className="text-lg font-bold">0{index + 1}</span>
                 </div>
                 <h3 className="text-lg font-bold">{title}</h3>
-                <p className={`mt-2 text-sm leading-6 ${index === 1 ? "text-purple-100/65" : index === 3 ? "text-white/75" : "text-gray-500"}`}>
+                <p
+                  className={`mt-2 text-sm leading-6 ${index === 1 ? "text-purple-100/65" : index === 3 ? "text-white/75" : "text-gray-500"}`}
+                >
                   {description}
                 </p>
               </div>
@@ -337,17 +352,27 @@ export default function LocalSeoHamiltonPage() {
                 <ul className="mt-6 grid gap-3 border-t border-purple-100 pt-6 sm:grid-cols-2">
                   {service.items.map((item) => (
                     <li key={item} className="flex items-start gap-2 text-sm leading-6 text-gray-600">
-                      <span className="mt-0.5 text-purple-600"><CheckIcon /></span>
+                      <span className="mt-0.5 text-purple-600">
+                        <CheckIcon />
+                      </span>
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
+
+                {service.number === "01" && (
+                  <Link
+                    href="/google-business-profile-optimization-hamilton"
+                    className="mt-6 inline-flex items-center gap-2 font-bold text-purple-700 transition hover:gap-3"
+                  >
+                    Explore Google Business Profile Optimization <ArrowIcon />
+                  </Link>
+                )}
               </article>
             ))}
           </div>
         </div>
       </section>
-
       {/* CUSTOMER JOURNEY */}
       <section className="bg-[#faf8fc] px-6 py-20 lg:px-10 lg:py-28">
         <div className="mx-auto max-w-7xl">
@@ -363,7 +388,10 @@ export default function LocalSeoHamiltonPage() {
           </div>
           <div className="mt-14 grid gap-5 md:grid-cols-3">
             {journey.map((item) => (
-              <article key={item.number} className="rounded-3xl border border-gray-100 bg-white p-8 shadow-lg shadow-purple-900/5">
+              <article
+                key={item.number}
+                className="rounded-3xl border border-gray-100 bg-white p-8 shadow-lg shadow-purple-900/5"
+              >
                 <span className="flex h-12 w-12 items-center justify-center rounded-xl bg-purple-100 font-bold text-purple-700">
                   {item.number}
                 </span>
@@ -389,18 +417,37 @@ export default function LocalSeoHamiltonPage() {
               available before deciding what to prioritize.
             </p>
             <p className="mt-4 leading-8 text-purple-100/70">
-              The goal isn&apos;t to produce a long list of technical tasks. It&apos;s to make practical improvements that support
-              stronger visibility and customer acquisition.
+              The goal isn&apos;t to produce a long list of technical tasks. It&apos;s to make practical improvements
+              that support stronger visibility and customer acquisition.
             </p>
           </div>
           <div className="space-y-4">
             {[
-              ["01", "Identify opportunities", "Review your online presence, understand your goals and find areas where improvements could make a difference."],
-              ["02", "Prioritize what matters", "Choose improvements based on relevance to your customers, business objectives and the effort involved."],
-              ["03", "Implement improvements", "Make focused changes across your Google Business Profile, website and other relevant areas."],
-              ["04", "Monitor and improve", "Review performance, evaluate what is working and identify further opportunities."],
+              [
+                "01",
+                "Identify opportunities",
+                "Review your online presence, understand your goals and find areas where improvements could make a difference.",
+              ],
+              [
+                "02",
+                "Prioritize what matters",
+                "Choose improvements based on relevance to your customers, business objectives and the effort involved.",
+              ],
+              [
+                "03",
+                "Implement improvements",
+                "Make focused changes across your Google Business Profile, website and other relevant areas.",
+              ],
+              [
+                "04",
+                "Monitor and improve",
+                "Review performance, evaluate what is working and identify further opportunities.",
+              ],
             ].map(([number, title, description]) => (
-              <div key={number} className="flex gap-5 rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm transition hover:border-purple-300/40 hover:bg-white/[0.09]">
+              <div
+                key={number}
+                className="flex gap-5 rounded-2xl border border-white/10 bg-white/[0.06] p-6 backdrop-blur-sm transition hover:border-purple-300/40 hover:bg-white/[0.09]"
+              >
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-purple-500 to-fuchsia-500 font-bold shadow-lg shadow-purple-950/40">
                   {number}
                 </div>
@@ -429,22 +476,54 @@ export default function LocalSeoHamiltonPage() {
           </div>
           <div className="mt-12 grid gap-6 md:grid-cols-2">
             <div className="rounded-3xl border border-gray-100 bg-[#faf8fc] p-8 shadow-lg shadow-purple-900/5">
-              <span className="inline-flex rounded-full bg-purple-100 px-4 py-2 text-xs font-bold uppercase tracking-wider text-purple-700">Project-based</span>
+              <span className="inline-flex rounded-full bg-purple-100 px-4 py-2 text-xs font-bold uppercase tracking-wider text-purple-700">
+                Project-based
+              </span>
               <h3 className="mt-5 text-2xl font-extrabold">One-time SEO projects</h3>
-              <p className="mt-3 leading-7 text-gray-500">For businesses looking to address a specific issue or improve a particular area of their online presence.</p>
+              <p className="mt-3 leading-7 text-gray-500">
+                For businesses looking to address a specific issue or improve a particular area of their online
+                presence.
+              </p>
               <ul className="mt-6 space-y-3">
-                {["Local SEO audits", "Google Business Profile optimization", "Keyword and competitor research", "Website and technical SEO improvements", "New service and location landing pages"].map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-sm leading-6 text-gray-600"><span className="mt-0.5 text-purple-600"><CheckIcon /></span>{item}</li>
+                {[
+                  "Local SEO audits",
+                  "Google Business Profile optimization",
+                  "Keyword and competitor research",
+                  "Website and technical SEO improvements",
+                  "New service and location landing pages",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-sm leading-6 text-gray-600">
+                    <span className="mt-0.5 text-purple-600">
+                      <CheckIcon />
+                    </span>
+                    {item}
+                  </li>
                 ))}
               </ul>
             </div>
             <div className="rounded-3xl border border-purple-200 bg-[#2b1c3a] p-8 text-white shadow-xl shadow-purple-900/10">
-              <span className="inline-flex rounded-full border border-purple-200/20 bg-purple-400/15 px-4 py-2 text-xs font-bold uppercase tracking-wider text-purple-200">Ongoing support</span>
+              <span className="inline-flex rounded-full border border-purple-200/20 bg-purple-400/15 px-4 py-2 text-xs font-bold uppercase tracking-wider text-purple-200">
+                Ongoing support
+              </span>
               <h3 className="mt-5 text-2xl font-extrabold">Ongoing SEO management</h3>
-              <p className="mt-3 leading-7 text-purple-100/70">For businesses looking for continuous improvements and long-term growth through organic search.</p>
+              <p className="mt-3 leading-7 text-purple-100/70">
+                For businesses looking for continuous improvements and long-term growth through organic search.
+              </p>
               <ul className="mt-6 space-y-3">
-                {["Ongoing keyword and competitor research", "Google Business Profile improvements", "Website and content optimization", "Technical SEO monitoring", "Performance tracking and reporting", "Identifying and implementing new opportunities"].map((item) => (
-                  <li key={item} className="flex items-start gap-2 text-sm leading-6 text-purple-50/90"><span className="mt-0.5 text-purple-300"><CheckIcon /></span>{item}</li>
+                {[
+                  "Ongoing keyword and competitor research",
+                  "Google Business Profile improvements",
+                  "Website and content optimization",
+                  "Technical SEO monitoring",
+                  "Performance tracking and reporting",
+                  "Identifying and implementing new opportunities",
+                ].map((item) => (
+                  <li key={item} className="flex items-start gap-2 text-sm leading-6 text-purple-50/90">
+                    <span className="mt-0.5 text-purple-300">
+                      <CheckIcon />
+                    </span>
+                    {item}
+                  </li>
                 ))}
               </ul>
             </div>
@@ -469,9 +548,17 @@ export default function LocalSeoHamiltonPage() {
               particularly interested in businesses that rely on enquiries, consultations and appointments.
             </p>
             <ul className="mt-7 grid gap-3 sm:grid-cols-2">
-              {["Medical aesthetics and cosmetic clinics", "Dental and specialist healthcare practices", "Appointment-based businesses", "Established local service businesses"].map((item) => (
+              {[
+                "Medical aesthetics and cosmetic clinics",
+                "Dental and specialist healthcare practices",
+                "Appointment-based businesses",
+                "Established local service businesses",
+              ].map((item) => (
                 <li key={item} className="flex items-start gap-2 text-sm font-semibold text-gray-700">
-                  <span className="mt-0.5 text-purple-600"><CheckIcon /></span>{item}
+                  <span className="mt-0.5 text-purple-600">
+                    <CheckIcon />
+                  </span>
+                  {item}
                 </li>
               ))}
             </ul>
@@ -480,8 +567,8 @@ export default function LocalSeoHamiltonPage() {
             <p className="text-xs font-bold uppercase tracking-[0.2em] text-purple-300">An example</p>
             <h3 className="mt-4 text-2xl font-extrabold">Helping a cosmetic clinic attract treatment enquiries.</h3>
             <p className="mt-4 leading-7 text-purple-100/70">
-              A medical aesthetics clinic may want to attract more enquiries for Botox, dermal fillers, microneedling
-              or laser treatments.
+              A medical aesthetics clinic may want to attract more enquiries for Botox, dermal fillers, microneedling or
+              laser treatments.
             </p>
             <p className="mt-4 leading-7 text-purple-100/70">
               We can identify relevant search opportunities, improve treatment-specific pages, strengthen Google
@@ -506,8 +593,8 @@ export default function LocalSeoHamiltonPage() {
                   Let&apos;s find an opportunity in your business.
                 </h2>
                 <p className="mt-6 max-w-xl text-lg leading-8 text-white/75">
-                  Apply for a free seven-day improvement trial. We&apos;ll review your online presence, agree on one focused
-                  improvement and show you what we accomplished.
+                  Apply for a free seven-day improvement trial. We&apos;ll review your online presence, agree on one
+                  focused improvement and show you what we accomplished.
                 </p>
                 <Link
                   href="/apply"
@@ -516,15 +603,23 @@ export default function LocalSeoHamiltonPage() {
                   Apply for the free trial <ArrowIcon />
                 </Link>
                 <p className="mt-5 text-sm text-white/65">
-                  No obligation to continue. Trial availability is limited and applications are reviewed for suitability.
+                  No obligation to continue. Trial availability is limited and applications are reviewed for
+                  suitability.
                 </p>
               </div>
               <div className="rounded-3xl border border-white/20 bg-white/10 p-6 shadow-2xl backdrop-blur-md sm:p-8">
                 <p className="text-sm font-bold uppercase tracking-[0.18em] text-purple-100">What to expect</p>
                 <div className="mt-7 space-y-6">
-                  {["A review of your online presence", "One agreed, focused improvement", "A clear explanation of the work completed", "A review of further opportunities"].map((item) => (
+                  {[
+                    "A review of your online presence",
+                    "One agreed, focused improvement",
+                    "A clear explanation of the work completed",
+                    "A review of further opportunities",
+                  ].map((item) => (
                     <div key={item} className="flex items-start gap-3">
-                      <div className="mt-0.5 text-purple-200"><CheckIcon /></div>
+                      <div className="mt-0.5 text-purple-200">
+                        <CheckIcon />
+                      </div>
                       <p className="font-medium leading-6 text-white/90">{item}</p>
                     </div>
                   ))}
@@ -552,16 +647,24 @@ export default function LocalSeoHamiltonPage() {
             <p className="mt-5 leading-7 text-gray-500">
               Want to understand whether local SEO is right for your business? Get in touch and we can discuss it.
             </p>
-            <Link href="/contact" className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5">
+            <Link
+              href="/contact"
+              className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5"
+            >
               Contact Peak Digital <ArrowIcon />
             </Link>
           </div>
           <div className="space-y-3">
             {faqs.map((faq) => (
-              <details key={faq.question} className="group rounded-2xl border border-gray-200 bg-[#faf8fc] p-6 open:border-purple-200 open:bg-purple-50/50">
+              <details
+                key={faq.question}
+                className="group rounded-2xl border border-gray-200 bg-[#faf8fc] p-6 open:border-purple-200 open:bg-purple-50/50"
+              >
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-5 font-bold text-[#21152f] marker:hidden">
                   {faq.question}
-                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-purple-700 shadow-sm transition group-open:rotate-45">+</span>
+                  <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-white text-purple-700 shadow-sm transition group-open:rotate-45">
+                    +
+                  </span>
                 </summary>
                 <p className="mt-4 max-w-2xl leading-7 text-gray-600">{faq.answer}</p>
               </details>
@@ -574,12 +677,15 @@ export default function LocalSeoHamiltonPage() {
       <section className="relative overflow-hidden bg-[#24162f] px-6 py-20 text-center text-white lg:px-10 lg:py-24">
         <div className="pointer-events-none absolute left-1/2 top-0 h-80 w-80 -translate-x-1/2 rounded-full bg-purple-600/25 blur-[100px]" />
         <div className="relative mx-auto max-w-3xl">
-          <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-300">Your next improvement starts here</p>
+          <p className="text-sm font-bold uppercase tracking-[0.2em] text-purple-300">
+            Your next improvement starts here
+          </p>
           <h2 className="mt-5 text-4xl font-black tracking-tight sm:text-5xl">
             More visibility. More enquiries. More customers.
           </h2>
           <p className="mx-auto mt-5 max-w-xl leading-7 text-purple-100/70">
-            Let&apos;s take a closer look at your business and identify where a focused improvement could make a difference.
+            Let&apos;s take a closer look at your business and identify where a focused improvement could make a
+            difference.
           </p>
           <Link
             href="/apply"
