@@ -672,7 +672,7 @@ export default function Home() {
               Want to understand whether the trial is suitable for your business? Get in touch and we can discuss it.
             </p>
             <Link
-              href="/Contact"
+              href="/contact"
               className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5"
             >
               Contact Peak Digital <ArrowIcon />

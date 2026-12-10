@@ -214,7 +214,7 @@ export default function LocalSeoHamiltonPage() {
                   Apply for a free 7-day trial <ArrowIcon />
                 </Link>
                 <Link
-                  href="/Contact"
+                  href="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
                 >
                   Discuss your business <ArrowIcon diagonal />
@@ -552,7 +552,7 @@ export default function LocalSeoHamiltonPage() {
             <p className="mt-5 leading-7 text-gray-500">
               Want to understand whether local SEO is right for your business? Get in touch and we can discuss it.
             </p>
-            <Link href="/Contact" className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5">
+            <Link href="/contact" className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5">
               Contact Peak Digital <ArrowIcon />
             </Link>
           </div>

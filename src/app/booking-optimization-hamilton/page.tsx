@@ -163,7 +163,7 @@ export default function BookingOptimizationPage() {
               </Link>
 
               <Link
-                href="/Contact"
+                href="/contact"
                 className="inline-flex items-center justify-center rounded-xl border border-slate-300 bg-white px-7 py-4 font-semibold text-slate-800 transition hover:border-purple-300 hover:text-purple-700"
               >
                 Discuss Your Business
@@ -560,7 +560,7 @@ export default function BookingOptimizationPage() {
             identify practical ways to improve it.
           </p>
           <Link
-            href="/Contact"
+            href="/contact"
             className="mt-9 inline-flex items-center justify-center gap-2 rounded-xl bg-purple-600 px-8 py-4 font-semibold text-white transition hover:bg-purple-700"
           >
             Get in Touch

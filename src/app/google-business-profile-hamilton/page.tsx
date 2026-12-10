@@ -233,7 +233,7 @@ export default function GoogleBusinessProfilePage() {
                   Apply for a free 7-day trial <ArrowIcon />
                 </Link>
                 <Link
-                  href="/Contact"
+                  href="/contact"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/20 px-7 py-4 font-semibold text-white transition hover:bg-white/10"
                 >
                   Discuss your business <ArrowIcon diagonal />
@@ -709,7 +709,7 @@ export default function GoogleBusinessProfilePage() {
               optimization is right for your business? Get in touch.
             </p>
             <Link
-              href="/Contact"
+              href="/contact"
               className="mt-7 inline-flex items-center gap-3 font-bold text-purple-700 transition hover:gap-5"
             >
               Contact Peak Digital <ArrowIcon />
