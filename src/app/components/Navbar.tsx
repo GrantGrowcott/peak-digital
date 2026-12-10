@@ -115,7 +115,6 @@ export default function NavBar() {
           >
             FAQ
           </Link>
-
           <Link
             href="/contact"
             className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
