@@ -1,3 +1,4 @@
+
 import Image from "next/image";
 import Link from "next/link";
 import TrackedLink from "./TrackedLink";
@@ -34,11 +35,24 @@ export default function NavBar() {
             Services
           </Link>
 
-          <Link href="/#about" className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600">
+          <Link
+            href="/local-seo-hamilton"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
+            Local SEO
+          </Link>
+
+          <Link
+            href="/#about"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
             About
           </Link>
 
-          <Link href="/#faq" className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600">
+          <Link
+            href="/#faq"
+            className="text-sm font-semibold text-[#21152f] transition-colors hover:text-purple-600"
+          >
             FAQ
           </Link>
 
@@ -64,7 +78,9 @@ export default function NavBar() {
           <details className="group">
             <summary className="flex cursor-pointer list-none items-center gap-2 rounded-lg border border-purple-200 px-4 py-2 text-sm font-semibold text-[#21152f] transition hover:bg-purple-50">
               Menu
-              <span className="transition-transform duration-200 group-open:rotate-180">▼</span>
+              <span className="transition-transform duration-200 group-open:rotate-180">
+                ▼
+              </span>
             </summary>
 
             <div className="absolute inset-x-0 top-full z-50 border-t border-slate-200 bg-white px-6 py-6 shadow-xl">
@@ -81,6 +97,13 @@ export default function NavBar() {
                   className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
                 >
                   Services
+                </Link>
+
+                <Link
+                  href="/local-seo-hamilton"
+                  className="rounded-lg px-4 py-4 text-base font-semibold text-[#21152f] transition hover:bg-purple-50 hover:text-purple-600"
+                >
+                  Local SEO
                 </Link>
 
                 <Link

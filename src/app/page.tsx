@@ -464,39 +464,66 @@ export default function Home() {
           </div>
 
           <div className="mt-12 grid gap-6 md:grid-cols-2">
-            {services.map((service) => (
-              <article
-                key={service.number}
-                className="group overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-lg shadow-purple-900/5 transition hover:-translate-y-1 hover:shadow-xl"
-              >
-                <div className="relative h-64 overflow-hidden">
-                  <Image
-                    src={service.image}
-                    alt={service.title}
-                    fill
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover transition duration-700 group-hover:scale-105"
-                  />
-                  <span className="absolute left-5 top-5 rounded-full bg-[#24162f]/85 px-4 py-2 text-xs font-bold text-white backdrop-blur">
-                    {service.number}
-                  </span>
-                </div>
-                <div className="p-7 sm:p-8">
-                  <h3 className="text-2xl font-extrabold">{service.title}</h3>
-                  <p className="mt-3 max-w-xl leading-7 text-gray-500">{service.description}</p>
-                  <div className="mt-6 flex flex-wrap gap-2">
-                    {service.tags.map((tag) => (
-                      <span
-                        key={tag}
-                        className="rounded-full bg-purple-50 px-3 py-2 text-xs font-semibold text-purple-700"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-              </article>
-            ))}
+            
+{services.map((service) => {
+  const card = (
+    <article className="group overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-lg shadow-purple-900/5 transition hover:-translate-y-1 hover:shadow-xl">
+      <div className="relative h-64 overflow-hidden">
+        <Image
+          src={service.image}
+          alt={service.title}
+          fill
+          sizes="(max-width: 768px) 100vw, 50vw"
+          className="object-cover transition duration-700 group-hover:scale-105"
+        />
+        <span className="absolute left-5 top-5 rounded-full bg-[#24162f]/85 px-4 py-2 text-xs font-bold text-white backdrop-blur">
+          {service.number}
+        </span>
+      </div>
+
+      <div className="p-7 sm:p-8">
+        <h3 className="text-2xl font-extrabold">{service.title}</h3>
+
+        <p className="mt-3 max-w-xl leading-7 text-gray-500">
+          {service.description}
+        </p>
+
+        <div className="mt-6 flex flex-wrap gap-2">
+          {service.tags.map((tag) => (
+            <span
+              key={tag}
+              className="rounded-full bg-purple-50 px-3 py-2 text-xs font-semibold text-purple-700"
+            >
+              {tag}
+            </span>
+          ))}
+        </div>
+
+        {service.number === "01" && (
+          <span className="mt-7 inline-flex items-center gap-2 font-bold text-purple-700 transition group-hover:gap-3">
+            Explore Local SEO <ArrowIcon />
+          </span>
+        )}
+      </div>
+    </article>
+  );
+
+  return service.number === "01" ? (
+    <Link
+      key={service.number}
+      href="/local-seo-hamilton"
+      className="block rounded-3xl focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-purple-300"
+      aria-label="Explore Local SEO services in Hamilton"
+    >
+      {card}
+    </Link>
+  ) : (
+    <div key={service.number} className="contents">
+      {card}
+    </div>
+  );
+})}
+
           </div>
         </div>
       </section>
